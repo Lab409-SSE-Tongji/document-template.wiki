@@ -1,0 +1,1 @@
+This article describes how to add images to documents (Requirement Specification, Outline Design, Detail Design) in repository wiki.
