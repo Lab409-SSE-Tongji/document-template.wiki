@@ -1,0 +1,1 @@
+This article describes how to add a reference document stored in <cloud.x-lab.ac> to the document.
